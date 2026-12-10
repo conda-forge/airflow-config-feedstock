@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-config
-  version: "1.13.1"
+  version: "1.13.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-config/airflow_config-${{ version }}.tar.gz
-  sha256: c57b9911de4a6975543907a0f3c36c576c43c118771651a181d53f1c8604652a
+  sha256: eb5cd0b1ed68c44064b0323cf3f98c7f2f1f8de32e2d16b9016ed951323ee1cf
 
 build:
   number: 0
