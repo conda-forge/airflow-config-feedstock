@@ -29,7 +29,7 @@ requirements:
     - pnpm
   run:
     - python >=${{ python_min }}
-    - airflow-pydantic >=1.6,<1.8
+    - airflow-pydantic >=1.6,<1.9
     - colorlog
     - hydra-core
     - jinja2
