@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-config
-  version: "1.13.2"
+  version: "1.13.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-config/airflow_config-${{ version }}.tar.gz
-  sha256: eb5cd0b1ed68c44064b0323cf3f98c7f2f1f8de32e2d16b9016ed951323ee1cf
+  sha256: 59044e28ee125522fb54e80daf75fd7e7e6148c360eaf9bc6a544fc74cc49a78
 
 build:
   number: 0
@@ -29,7 +29,7 @@ requirements:
     - pnpm
   run:
     - python >=${{ python_min }}
-    - airflow-pydantic >=1.6,<1.8
+    - airflow-pydantic >=1.6,<1.9
     - colorlog
     - hydra-core
     - jinja2
